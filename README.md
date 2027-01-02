@@ -39,6 +39,7 @@ Requires `ffmpeg` (with libx264 and libsvtav1) and ImageMagick 7 (`magick`).
 | Hero video selection | `src/components/Hero.astro` |
 | Enquiry form (WhatsApp hand-off) | `src/components/EnquiryForm.astro` |
 | FAQ (answers from the brand book only) | `src/components/Faq.astro` |
+| Where the footer's **Office** link goes | `vercel.json` (redirects `/office`) |
 | Research and design plan | `docs/website-research.md`, `docs/design-plan.md` |
 
 ## Enquiries
